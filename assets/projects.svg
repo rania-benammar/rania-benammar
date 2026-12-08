@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 902" width="1400" height="902" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" xml:space="preserve">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1f52"/><stop offset="1" stop-color="#0a0e29"/></linearGradient><linearGradient id="vg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8f7dff"/><stop offset="1" stop-color="#4d7cff"/></linearGradient><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#1d2352"/></pattern></defs>
+<rect width="1400" height="902" rx="18" fill="url(#bg)"/><rect width="1400" height="902" rx="18" fill="url(#dots)"/>
+<rect x="1.5" y="1.5" width="1397" height="899" rx="17" fill="none" stroke="#4f55c9" stroke-width="2"/>
+<path d="M1.5 19 a17.5 17.5 0 0 1 17.5 -17.5 H1381 a17.5 17.5 0 0 1 17.5 17.5 V44 H1.5 Z" fill="#1e2560"/>
+<circle cx="28" cy="23" r="6.5" fill="#b98cff"/>
+<circle cx="50" cy="23" r="6.5" fill="#ffd78a"/>
+<circle cx="72" cy="23" r="6.5" fill="#86e3b4"/>
+<text x="700" y="28" text-anchor="middle" font-size="14" fill="#9aa0d4" >allure-report/index.html</text>
+<rect x="0" y="44" width="1400" height="1.5" fill="#4f55c9"/>
+<text x="60" y="70" text-anchor="start" font-size="13" fill="#b98cff" font-weight="bold" letter-spacing="2" >RAPPORT DE CAMPAGNE · ALLENCE.CLOUD</text>
+<text x="60" y="104" text-anchor="start" font-size="28" fill="#eef0ff" font-weight="bold" >4 projets testés de bout en bout</text>
+<text x="60" y="130" text-anchor="start" font-size="14" fill="#9aa0d4" >Spécialiste QA &amp; Automatisation · janvier 2023 → aujourd'hui</text>
+<rect x="1215.84" y="92" width="124.16" height="26" rx="13.0" fill="none" stroke="#86e3b4" stroke-width="1.3"/>
+<text x="1277.9199999999998" y="109" text-anchor="middle" font-size="14" fill="#86e3b4" font-weight="bold" >4 / 4 passed</text>
+<rect x="36" y="164" width="651" height="340" rx="12" fill="#151b45" stroke="#4f55c9" stroke-width="1.5"/>
+<rect x="36" y="164" width="6" height="340" rx="3" fill="#8f7dff" />
+<text x="64" y="204" text-anchor="start" font-size="20" fill="#eef0ff" font-weight="bold" >PROJET | CODE REVIEW</text>
+<rect x="64" y="216" width="116.72" height="24" rx="12.0" fill="none" stroke="#a99bff" stroke-width="1.3"/>
+<text x="122.36" y="231" text-anchor="middle" font-size="12" fill="#a99bff" font-weight="bold" >IA générative</text>
+<rect x="583.48" y="184" width="79.52" height="24" rx="12.0" fill="none" stroke="#86e3b4" stroke-width="1.3"/>
+<text x="623.24" y="199" text-anchor="middle" font-size="12" fill="#86e3b4" font-weight="bold" >✓ PASSED</text>
+<text x="64" y="272" text-anchor="start" font-size="13.5" fill="#9aa0d4" >Outil de revue de code basé sur l'IA générative : analyse des merge</text>
+<text x="64" y="291" text-anchor="start" font-size="13.5" fill="#9aa0d4" >requests, détection de problèmes et recommandations aux développeurs.</text>
+<text x="64" y="320" text-anchor="start" font-size="14" ><tspan fill="#86e3b4" font-weight="bold">✓ </tspan><tspan fill="#eef0ff">Stratégie de test, campagnes Squash TM &amp; Xray, UAT</tspan></text>
+<text x="64" y="344" text-anchor="start" font-size="14" ><tspan fill="#86e3b4" font-weight="bold">✓ </tspan><tspan fill="#eef0ff">API : Postman + Newman, rapports HTML Allure</tspan></text>
+<text x="64" y="368" text-anchor="start" font-size="14" ><tspan fill="#86e3b4" font-weight="bold">✓ </tspan><tspan fill="#eef0ff">UI : Selenium WebDriver (Java, POM), BDD Cucumber, CI/CD</tspan></text>
+<rect x="64" y="390" width="595" height="1" rx="0" fill="#4f55c9" opacity=".6"/>
+<text x="64" y="414" text-anchor="start" font-size="12" fill="#b98cff" font-weight="bold" letter-spacing="1.5" >VALEUR MÉTIER</text>
+<text x="64" y="436" text-anchor="start" font-size="14" fill="#c7c9ff" >Évaluation comparative de modèles LLM et validation des recommandations IA</text>
+<text x="64" y="484" text-anchor="start" font-size="12.5" fill="#8189c7" >Postman · Newman · Allure · Xray · Squash TM · Cucumber · Selenium · Java</text>
+<rect x="713" y="164" width="651" height="340" rx="12" fill="#151b45" stroke="#4f55c9" stroke-width="1.5"/>
+<rect x="713" y="164" width="6" height="340" rx="3" fill="#8f7dff" />
+<text x="741" y="204" text-anchor="start" font-size="20" fill="#eef0ff" font-weight="bold" >PROJET | MOVEO</text>
+<rect x="741" y="216" width="124.16" height="24" rx="12.0" fill="none" stroke="#a99bff" stroke-width="1.3"/>
+<text x="803.08" y="231" text-anchor="middle" font-size="12" fill="#a99bff" font-weight="bold" >Recrutement IA</text>
+<rect x="1260.48" y="184" width="79.52" height="24" rx="12.0" fill="none" stroke="#86e3b4" stroke-width="1.3"/>
+<text x="1300.24" y="199" text-anchor="middle" font-size="12" fill="#86e3b4" font-weight="bold" >✓ PASSED</text>
+<text x="741" y="272" text-anchor="start" font-size="13.5" fill="#9aa0d4" >Application de recrutement : gestion des candidatures, présélection des</text>
+<text x="741" y="291" text-anchor="start" font-size="13.5" fill="#9aa0d4" >profils et premiers entretiens avec un bot IA.</text>
+<text x="741" y="320" text-anchor="start" font-size="14" ><tspan fill="#86e3b4" font-weight="bold">✓ </tspan><tspan fill="#eef0ff">Analyse des flux, de la candidature à la recommandation IA</tspan></text>
+<text x="741" y="344" text-anchor="start" font-size="14" ><tspan fill="#86e3b4" font-weight="bold">✓ </tspan><tspan fill="#eef0ff">Campagnes Zephyr, UAT avec les métiers, suivi Jira</tspan></text>
+<text x="741" y="368" text-anchor="start" font-size="14" ><tspan fill="#86e3b4" font-weight="bold">✓ </tspan><tspan fill="#eef0ff">UI : Selenium WebDriver + Playwright MCP assisté par agents IA</tspan></text>
+<rect x="741" y="390" width="595" height="1" rx="0" fill="#4f55c9" opacity=".6"/>
+<text x="741" y="414" text-anchor="start" font-size="12" fill="#b98cff" font-weight="bold" letter-spacing="1.5" >VALEUR MÉTIER</text>
+<text x="741" y="436" text-anchor="start" font-size="14" fill="#c7c9ff" >Recommandations de candidats fiables et parcours RH sécurisés</text>
+<text x="741" y="484" text-anchor="start" font-size="12.5" fill="#8189c7" >Postman · Newman · Zephyr · Selenium · Playwright MCP · Jira</text>
+<rect x="36" y="530" width="651" height="340" rx="12" fill="#151b45" stroke="#4f55c9" stroke-width="1.5"/>
+<rect x="36" y="530" width="6" height="340" rx="3" fill="#8f7dff" />
+<text x="64" y="570" text-anchor="start" font-size="20" fill="#eef0ff" font-weight="bold" >PROJET | ALLGO</text>
+<rect x="64" y="582" width="161.35999999999999" height="24" rx="12.0" fill="none" stroke="#a99bff" stroke-width="1.3"/>
+<text x="144.68" y="597" text-anchor="middle" font-size="12" fill="#a99bff" font-weight="bold" >Paie · Congés · CRA</text>
+<rect x="583.48" y="550" width="79.52" height="24" rx="12.0" fill="none" stroke="#86e3b4" stroke-width="1.3"/>
+<text x="623.24" y="565" text-anchor="middle" font-size="12" fill="#86e3b4" font-weight="bold" >✓ PASSED</text>
+<text x="64" y="638" text-anchor="start" font-size="13.5" fill="#9aa0d4" >Application interne de gestion de la paie, des congés et des comptes</text>
+<text x="64" y="657" text-anchor="start" font-size="13.5" fill="#9aa0d4" >rendus d'activité, sur web, iOS et Android.</text>
+<text x="64" y="686" text-anchor="start" font-size="14" ><tspan fill="#86e3b4" font-weight="bold">✓ </tspan><tspan fill="#eef0ff">Cahier de tests, campagnes TestRail, tests de régression</tspan></text>
+<text x="64" y="710" text-anchor="start" font-size="14" ><tspan fill="#86e3b4" font-weight="bold">✓ </tspan><tspan fill="#eef0ff">Parcours vérifiés sur web, iOS et Android, UAT</tspan></text>
+<text x="64" y="734" text-anchor="start" font-size="14" ><tspan fill="#86e3b4" font-weight="bold">✓ </tspan><tspan fill="#eef0ff">Login et ajout du CRA automatisés avec Playwright</tspan></text>
+<rect x="64" y="756" width="595" height="1" rx="0" fill="#4f55c9" opacity=".6"/>
+<text x="64" y="780" text-anchor="start" font-size="12" fill="#b98cff" font-weight="bold" letter-spacing="1.5" >VALEUR MÉTIER</text>
+<text x="64" y="802" text-anchor="start" font-size="14" fill="#c7c9ff" >Réduction des risques financiers et opérationnels</text>
+<text x="64" y="850" text-anchor="start" font-size="12.5" fill="#8189c7" >Postman · TestRail · Jira · Playwright · Python</text>
+<rect x="713" y="530" width="651" height="340" rx="12" fill="#151b45" stroke="#4f55c9" stroke-width="1.5"/>
+<rect x="713" y="530" width="6" height="340" rx="3" fill="#8f7dff" />
+<text x="741" y="570" text-anchor="start" font-size="20" fill="#eef0ff" font-weight="bold" >PROJET | LLM GATEWAY</text>
+<rect x="741" y="582" width="116.72" height="24" rx="12.0" fill="none" stroke="#a99bff" stroke-width="1.3"/>
+<text x="799.36" y="597" text-anchor="middle" font-size="12" fill="#a99bff" font-weight="bold" >Plateforme IA</text>
+<rect x="1260.48" y="550" width="79.52" height="24" rx="12.0" fill="none" stroke="#86e3b4" stroke-width="1.3"/>
+<text x="1300.24" y="565" text-anchor="middle" font-size="12" fill="#86e3b4" font-weight="bold" >✓ PASSED</text>
+<text x="741" y="638" text-anchor="start" font-size="13.5" fill="#9aa0d4" >Passerelle multi-tenant d'accès aux modèles LLM : clés API, policies,</text>
+<text x="741" y="657" text-anchor="start" font-size="13.5" fill="#9aa0d4" >budgets, outils MCP et observabilité Langfuse.</text>
+<text x="741" y="686" text-anchor="start" font-size="14" ><tspan fill="#86e3b4" font-weight="bold">✓ </tspan><tspan fill="#eef0ff">Cahier de tests, campagnes TestLink, régression, UAT</tspan></text>
+<text x="741" y="710" text-anchor="start" font-size="14" ><tspan fill="#86e3b4" font-weight="bold">✓ </tspan><tspan fill="#eef0ff">API : Postman + Newman, scripts de validation JS</tspan></text>
+<text x="741" y="734" text-anchor="start" font-size="14" ><tspan fill="#86e3b4" font-weight="bold">✓ </tspan><tspan fill="#eef0ff">Tests UI automatisés avec Cypress</tspan></text>
+<rect x="741" y="756" width="595" height="1" rx="0" fill="#4f55c9" opacity=".6"/>
+<text x="741" y="780" text-anchor="start" font-size="12" fill="#b98cff" font-weight="bold" letter-spacing="1.5" >VALEUR MÉTIER</text>
+<text x="741" y="802" text-anchor="start" font-size="14" fill="#c7c9ff" >Gouvernance de l'IA et maîtrise des coûts : qualité, latence, tokens</text>
+<text x="741" y="850" text-anchor="start" font-size="12.5" fill="#8189c7" >Postman · Newman · TestLink · Cypress · Python</text>
+</svg>

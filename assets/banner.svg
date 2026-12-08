@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 440" width="1400" height="440" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" xml:space="preserve">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1f52"/><stop offset="1" stop-color="#0a0e29"/></linearGradient><linearGradient id="vg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8f7dff"/><stop offset="1" stop-color="#4d7cff"/></linearGradient><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#1d2352"/></pattern></defs>
+<rect width="1400" height="440" rx="18" fill="url(#bg)"/><rect width="1400" height="440" rx="18" fill="url(#dots)"/>
+<rect x="1.5" y="1.5" width="1397" height="437" rx="17" fill="none" stroke="#4f55c9" stroke-width="2"/>
+<path d="M1.5 19 a17.5 17.5 0 0 1 17.5 -17.5 H1381 a17.5 17.5 0 0 1 17.5 17.5 V44 H1.5 Z" fill="#1e2560"/>
+<circle cx="28" cy="23" r="6.5" fill="#b98cff"/>
+<circle cx="50" cy="23" r="6.5" fill="#ffd78a"/>
+<circle cx="72" cy="23" r="6.5" fill="#86e3b4"/>
+<text x="700" y="28" text-anchor="middle" font-size="14" fill="#9aa0d4" >rania-ben-ammar — zsh — profil.spec.ts</text>
+<rect x="0" y="44" width="1400" height="1.5" fill="#4f55c9"/>
+<rect x="36" y="70" width="700" height="340" rx="12" fill="#0b0f2c" stroke="#4f55c9" stroke-width="1.5"/>
+<text x="64" y="112" text-anchor="start" font-size="16" opacity="1"><tspan fill="#b98cff" font-weight="bold">$ </tspan><tspan fill="#eef0ff">npx playwright test </tspan><tspan fill="#c7c9ff">profil.spec.ts</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.0435;0.0978" dur="4.6s" fill="freeze"/></text>
+<text x="64" y="145" text-anchor="start" font-size="16" opacity="1"><tspan fill="#9aa0d4">Running 6 tests using 1 worker</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.1957;0.25" dur="4.6s" fill="freeze"/></text>
+<text x="64" y="178" text-anchor="start" font-size="16" opacity="1"><tspan fill="#86e3b4" font-weight="bold">  ✓ </tspan><tspan fill="#a99bff">profil</tspan><tspan fill="#eef0ff"> › QA manuelle &amp; automatisée · 4+ ans</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.3043;0.3587" dur="4.6s" fill="freeze"/></text>
+<text x="64" y="211" text-anchor="start" font-size="16" opacity="1"><tspan fill="#86e3b4" font-weight="bold">  ✓ </tspan><tspan fill="#a99bff">certif</tspan><tspan fill="#eef0ff"> › ISTQB CTFL · Niveau Fondation</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.3913;0.4457" dur="4.6s" fill="freeze"/></text>
+<text x="64" y="244" text-anchor="start" font-size="16" opacity="1"><tspan fill="#86e3b4" font-weight="bold">  ✓ </tspan><tspan fill="#a99bff">api</tspan><tspan fill="#eef0ff"> › Postman · Newman · Swagger</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.4783;0.5326" dur="4.6s" fill="freeze"/></text>
+<text x="64" y="277" text-anchor="start" font-size="16" opacity="1"><tspan fill="#86e3b4" font-weight="bold">  ✓ </tspan><tspan fill="#a99bff">ui</tspan><tspan fill="#eef0ff"> › Selenium · Cypress · Playwright</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5652;0.6196" dur="4.6s" fill="freeze"/></text>
+<text x="64" y="310" text-anchor="start" font-size="16" opacity="1"><tspan fill="#86e3b4" font-weight="bold">  ✓ </tspan><tspan fill="#a99bff">bdd</tspan><tspan fill="#eef0ff"> › Cucumber · Gherkin</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6522;0.7065" dur="4.6s" fill="freeze"/></text>
+<text x="64" y="343" text-anchor="start" font-size="16" opacity="1"><tspan fill="#86e3b4" font-weight="bold">  ✓ </tspan><tspan fill="#a99bff">ia</tspan><tspan fill="#eef0ff"> › tests de produits LLM &amp; agents IA</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7391;0.7935" dur="4.6s" fill="freeze"/></text>
+<text x="64" y="376" text-anchor="start" font-size="16" opacity="1"><tspan fill="#86e3b4" font-weight="bold">  6 passed</tspan><tspan fill="#9aa0d4"> · 0 failed</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.8696;0.9239" dur="4.6s" fill="freeze"/></text>
+<rect x="64" y="389" width="11" height="20" fill="#c7c9ff"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<text x="790" y="130" text-anchor="start" font-size="14" fill="#b98cff" font-weight="bold" letter-spacing="2" >// SPÉCIALISTE QA &amp; AUTOMATISATION</text>
+<text x="790" y="190" text-anchor="start" font-size="58" fill="#eef0ff" font-weight="bold" >Rania</text>
+<text x="790" y="252" font-size="58" font-weight="bold" fill="url(#vg)">Ben Ammar</text>
+<text x="790" y="296" text-anchor="start" font-size="17" fill="#c7c9ff" >Stratégie de tests · Validation métier</text>
+<text x="790" y="322" text-anchor="start" font-size="17" fill="#c7c9ff" >Qualité logicielle</text>
+<rect x="790" y="350" width="106.8" height="26" rx="13.0" fill="none" stroke="#ffd78a" stroke-width="1.3"/>
+<text x="843.4" y="367" text-anchor="middle" font-size="14" fill="#ffd78a" font-weight="bold" >ISTQB CTFL</text>
+<rect x="908.8" y="350" width="72.08" height="26" rx="13.0" fill="none" stroke="#8f7dff" stroke-width="1.3"/>
+<text x="944.8399999999999" y="367" text-anchor="middle" font-size="14" fill="#8f7dff" font-weight="bold" >+4 ans</text>
+<rect x="992.88" y="350" width="132.84" height="26" rx="13.0" fill="none" stroke="#a99bff" stroke-width="1.3"/>
+<text x="1059.3" y="367" text-anchor="middle" font-size="14" fill="#a99bff" font-weight="bold" >Paris, France</text>
+<g opacity=".9"><circle cx="1270" cy="170" r="44" fill="#1e2560" stroke="#8f7dff" stroke-width="6"/><line x1="1302" y1="202" x2="1340" y2="240" stroke="#8f7dff" stroke-width="12" stroke-linecap="round"/><path d="M1250 170 l14 15 l26 -30" fill="none" stroke="#86e3b4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="3s" repeatCount="indefinite"/></g>
+</svg>

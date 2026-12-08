@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 520" width="1400" height="520" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" xml:space="preserve">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1f52"/><stop offset="1" stop-color="#0a0e29"/></linearGradient><linearGradient id="vg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8f7dff"/><stop offset="1" stop-color="#4d7cff"/></linearGradient><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#1d2352"/></pattern></defs>
+<rect width="1400" height="520" rx="18" fill="url(#bg)"/><rect width="1400" height="520" rx="18" fill="url(#dots)"/>
+<rect x="1.5" y="1.5" width="1397" height="517" rx="17" fill="none" stroke="#4f55c9" stroke-width="2"/>
+<path d="M1.5 19 a17.5 17.5 0 0 1 17.5 -17.5 H1381 a17.5 17.5 0 0 1 17.5 17.5 V44 H1.5 Z" fill="#1e2560"/>
+<circle cx="28" cy="23" r="6.5" fill="#b98cff"/>
+<circle cx="50" cy="23" r="6.5" fill="#ffd78a"/>
+<circle cx="72" cy="23" r="6.5" fill="#86e3b4"/>
+<text x="700" y="28" text-anchor="middle" font-size="14" fill="#9aa0d4" >features/profil.feature</text>
+<rect x="0" y="44" width="1400" height="1.5" fill="#4f55c9"/>
+<rect x="36" y="70" width="880" height="420" rx="12" fill="#0b0f2c" stroke="#4f55c9" stroke-width="1.5"/>
+<rect x="36" y="70" width="56" height="420" rx="12" fill="#10153a" />
+<text x="76" y="108" text-anchor="end" font-size="14" fill="#5b62a6" >1</text>
+<text x="108" y="108" text-anchor="start" font-size="15.5" ><tspan fill="#9aa0d4"># language: fr</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.0;0.125" dur="2.4s" fill="freeze"/></text>
+<text x="76" y="139" text-anchor="end" font-size="14" fill="#5b62a6" >2</text>
+<text x="108" y="139" text-anchor="start" font-size="15.5" ><tspan fill="#b98cff" font-weight="bold">Fonctionnalité:</tspan><tspan fill="#eef0ff" font-weight="bold"> Profil de Rania Ben Ammar</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.0625;0.1875" dur="2.4s" fill="freeze"/></text>
+<text x="76" y="170" text-anchor="end" font-size="14" fill="#5b62a6" >3</text>
+<text x="108" y="170" text-anchor="start" font-size="15.5" ><tspan fill="#9aa0d4">  En tant que </tspan><tspan fill="#eef0ff">recruteur</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.125;0.25" dur="2.4s" fill="freeze"/></text>
+<text x="76" y="201" text-anchor="end" font-size="14" fill="#5b62a6" >4</text>
+<text x="108" y="201" text-anchor="start" font-size="15.5" ><tspan fill="#9aa0d4">  Je veux </tspan><tspan fill="#eef0ff">une QA rigoureuse, proactive et dotée d'un bon esprit d'équipe</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.1875;0.3125" dur="2.4s" fill="freeze"/></text>
+<text x="76" y="232" text-anchor="end" font-size="14" fill="#5b62a6" >5</text>
+<text x="108" y="232" text-anchor="start" font-size="15.5" ><tspan fill="#9aa0d4">  Afin de </tspan><tspan fill="#eef0ff">livrer des applications fiables et conformes aux exigences</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.25;0.375" dur="2.4s" fill="freeze"/></text>
+<text x="76" y="263" text-anchor="end" font-size="14" fill="#5b62a6" >6</text>
+<text x="76" y="294" text-anchor="end" font-size="14" fill="#5b62a6" >7</text>
+<text x="108" y="294" text-anchor="start" font-size="15.5" ><tspan fill="#b98cff" font-weight="bold">  Scénario:</tspan><tspan fill="#eef0ff" font-weight="bold"> Mise en production sereine</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.375;0.5" dur="2.4s" fill="freeze"/></text>
+<text x="76" y="325" text-anchor="end" font-size="14" fill="#5b62a6" >8</text>
+<text x="108" y="325" text-anchor="start" font-size="15.5" ><tspan fill="#b98cff" font-weight="bold">    Étant donné </tspan><tspan fill="#eef0ff">4 ans d'expérience en tests </tspan><tspan fill="#c7c9ff">"manuels"</tspan><tspan fill="#eef0ff"> et </tspan><tspan fill="#c7c9ff">"automatisés"</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.4375;0.5625" dur="2.4s" fill="freeze"/></text>
+<text x="76" y="356" text-anchor="end" font-size="14" fill="#5b62a6" >9</text>
+<text x="108" y="356" text-anchor="start" font-size="15.5" ><tspan fill="#b98cff" font-weight="bold">    Et </tspan><tspan fill="#eef0ff">une certification </tspan><tspan fill="#c7c9ff">"ISTQB CTFL"</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5;0.625" dur="2.4s" fill="freeze"/></text>
+<text x="76" y="387" text-anchor="end" font-size="14" fill="#5b62a6" >10</text>
+<text x="108" y="387" text-anchor="start" font-size="15.5" ><tspan fill="#b98cff" font-weight="bold">    Quand </tspan><tspan fill="#eef0ff">une nouvelle version arrive en recette</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5625;0.6875" dur="2.4s" fill="freeze"/></text>
+<text x="76" y="418" text-anchor="end" font-size="14" fill="#5b62a6" >11</text>
+<text x="108" y="418" text-anchor="start" font-size="15.5" ><tspan fill="#b98cff" font-weight="bold">    Alors </tspan><tspan fill="#eef0ff">les parcours critiques sont couverts par l'automatisation</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.625;0.75" dur="2.4s" fill="freeze"/></text>
+<text x="76" y="449" text-anchor="end" font-size="14" fill="#5b62a6" >12</text>
+<text x="108" y="449" text-anchor="start" font-size="15.5" ><tspan fill="#b98cff" font-weight="bold">    Et </tspan><tspan fill="#eef0ff">la qualité des livrables s'améliore en continu</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6875;0.8125" dur="2.4s" fill="freeze"/></text>
+<circle cx="880" cy="444" r="10" fill="none" stroke="#86e3b4" stroke-width="2"/><path d="M875.5 444 l3.2 3.5 l6.0 -7.0" fill="none" stroke="#86e3b4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="108" y="460" width="10" height="20" fill="#c7c9ff"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<rect x="946" y="70" width="418" height="420" rx="12" fill="#151b45" stroke="#4f55c9" stroke-width="1.5"/>
+<text x="970" y="104" text-anchor="start" font-size="15" fill="#b98cff" font-weight="bold" >.env.profil</text>
+<rect x="970" y="116" width="370" height="1.5" rx="0" fill="#4f55c9" />
+<text x="970" y="152" text-anchor="start" font-size="12.5" fill="#8f7dff" font-weight="bold" letter-spacing="1" >POSTE</text>
+<text x="970" y="172" text-anchor="start" font-size="15" fill="#eef0ff" >Spécialiste QA &amp; Automatisation</text>
+<text x="970" y="194" text-anchor="start" font-size="12.5" fill="#8f7dff" font-weight="bold" letter-spacing="1" >EXPERIENCE</text>
+<text x="970" y="214" text-anchor="start" font-size="15" fill="#eef0ff" >4+ ans</text>
+<text x="970" y="236" text-anchor="start" font-size="12.5" fill="#8f7dff" font-weight="bold" letter-spacing="1" >CERTIFICATION</text>
+<text x="970" y="256" text-anchor="start" font-size="15" fill="#eef0ff" >ISTQB CTFL</text>
+<text x="970" y="278" text-anchor="start" font-size="12.5" fill="#8f7dff" font-weight="bold" letter-spacing="1" >ENTREPRISE</text>
+<text x="970" y="298" text-anchor="start" font-size="15" fill="#eef0ff" >Allence.cloud</text>
+<text x="970" y="320" text-anchor="start" font-size="12.5" fill="#8f7dff" font-weight="bold" letter-spacing="1" >LOCALISATION</text>
+<text x="970" y="340" text-anchor="start" font-size="15" fill="#eef0ff" >Paris, France</text>
+<text x="970" y="362" text-anchor="start" font-size="12.5" fill="#8f7dff" font-weight="bold" letter-spacing="1" >METHODES</text>
+<text x="970" y="382" text-anchor="start" font-size="15" fill="#eef0ff" >Scrum · Kanban</text>
+<text x="970" y="404" text-anchor="start" font-size="12.5" fill="#8f7dff" font-weight="bold" letter-spacing="1" >LANGUES</text>
+<text x="970" y="424" text-anchor="start" font-size="15" fill="#eef0ff" >Français · Anglais</text>
+<text x="970" y="446" text-anchor="start" font-size="12.5" fill="#8f7dff" font-weight="bold" letter-spacing="1" >DIPLOME</text>
+<text x="970" y="466" text-anchor="start" font-size="15" fill="#eef0ff" >Master Intelligence d'Affaires</text>
+</svg>
